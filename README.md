@@ -1,2 +1,8 @@
 # python-practice-programs
-Collection of Python practice programs including loops, functions, patters
+
+This repository contains Python programs for practice and learning.
+Topics covered:
+- Python Basics
+- Loops
+- Functions
+- Pattern Programs
